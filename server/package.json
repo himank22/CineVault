@@ -1,23 +1,8 @@
 {
-  "name": "cinevault-server",
-  "version": "1.0.0",
-  "type": "module",
-  "scripts": {
-    "dev": "nodemon src/index.js",
-    "start": "node src/index.js"
-  },
+  "name": "cinevault-server", "version": "2.0.0", "private": true, "type": "module",
+  "scripts": {"dev":"nodemon src/index.js","start":"node src/index.js","check":"node --check src/index.js && node --check src/db.js && node --check src/routes/movies.js && node --check src/routes/auth.js"},
   "dependencies": {
-    "bcryptjs": "^2.4.3",
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.7",
-    "express": "^4.21.2",
-    "express-rate-limit": "^7.5.0",
-    "helmet": "^8.0.0",
-    "jsonwebtoken": "^9.0.2",
-    "multer": "^1.4.5-lts.1",
-    "mysql2": "^3.12.0"
+    "@aws-sdk/client-s3":"^3.1181.0","@aws-sdk/lib-storage":"^3.1181.0","bcryptjs":"^2.4.3","cors":"^2.8.5","dotenv":"^16.4.7","express":"^4.21.2","express-rate-limit":"^7.5.0","helmet":"^8.0.0","jsonwebtoken":"^9.0.2","multer":"^2.0.2","mysql2":"^3.12.0"
   },
-  "devDependencies": {
-    "nodemon": "^3.1.9"
-  }
+  "devDependencies":{"nodemon":"^3.1.9"}
 }
